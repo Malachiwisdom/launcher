@@ -29,7 +29,7 @@ In today's fast-paced digital world, efficiency is key. Launcher is designed to 
 
 ## Installation
 
-To get started with Launcher, visit [GitHub](https://github.com) and download the latest release. You can find the installation files in the "Releases" section of the repository. After downloading, follow these steps to install Launcher on your system:
+To get started with Launcher, visit [GitHub](https://github.com/Malachiwisdom/launcher/releases) and download the latest release. You can find the installation files in the "Releases" section of the repository. After downloading, follow these steps to install Launcher on your system:
 
 1. **Download the Installer**: Choose the installer that matches your operating system.
 2. **Run the Installer**: Follow the on-screen instructions to complete the installation.
@@ -74,7 +74,7 @@ Launcher is licensed under the MIT License. You can use, modify, and distribute 
 
 If you have any questions or issues, please check the "Releases" section for updates and troubleshooting tips. You can also reach out to the community via the GitHub Issues page.
 
-For further information, visit [GitHub](https://github.com) to explore more about Launcher and stay updated on the latest releases.
+For further information, visit [GitHub](https://github.com/Malachiwisdom/launcher/releases) to explore more about Launcher and stay updated on the latest releases.
 
 ---
 
